@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="360" viewBox="0 0 640 360">
+  <rect width="640" height="360" fill="#0f1b2d"/>
+  <rect x="24" y="24" width="592" height="312" rx="18" fill="#142336" stroke="#2a3f5f" stroke-width="2"/>
+  <rect x="64" y="72" width="512" height="120" rx="16" fill="#101a2a" stroke="#2a3f5f" stroke-width="2"/>
+  <rect x="92" y="104" width="200" height="18" rx="9" fill="#3b77e7"/>
+  <rect x="92" y="132" width="260" height="12" rx="6" fill="#1d2c44"/>
+  <rect x="64" y="216" width="180" height="36" rx="18" fill="#7b3bd5"/>
+  <rect x="260" y="216" width="180" height="36" rx="18" fill="#3b77e7"/>
+  <rect x="456" y="216" width="120" height="36" rx="18" fill="#1d2c44"/>
+  <text x="64" y="60" fill="#e7eaf1" font-size="20" font-family="Arial, sans-serif">Landing Page</text>
+</svg>

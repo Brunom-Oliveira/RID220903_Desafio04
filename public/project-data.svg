@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="360" viewBox="0 0 640 360">
+  <rect width="640" height="360" fill="#0f1b2d"/>
+  <rect x="24" y="24" width="592" height="312" rx="18" fill="#121f33" stroke="#2a3f5f" stroke-width="2"/>
+  <circle cx="96" cy="120" r="36" fill="#6b8cff"/>
+  <circle cx="180" cy="160" r="22" fill="#7b3bd5"/>
+  <circle cx="260" cy="120" r="18" fill="#3b77e7"/>
+  <rect x="320" y="96" width="248" height="18" rx="9" fill="#243650"/>
+  <rect x="320" y="128" width="200" height="12" rx="6" fill="#1d2c44"/>
+  <rect x="80" y="220" width="460" height="18" rx="9" fill="#243650"/>
+  <rect x="80" y="248" width="360" height="12" rx="6" fill="#1d2c44"/>
+  <text x="80" y="200" fill="#e7eaf1" font-size="20" font-family="Arial, sans-serif">Modelagem de dados</text>
+</svg>
