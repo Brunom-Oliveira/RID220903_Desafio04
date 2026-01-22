@@ -4,6 +4,7 @@ import "./App.css";
 function App() {
   const highlights = ["Projetos", "Tecnologias", "Sobre mim"];
   const [highlightIndex, setHighlightIndex] = useState(0);
+  const [isReady, setIsReady] = useState(false);
 
   useEffect(() => {
     const intervalId = setInterval(() => {
@@ -16,6 +17,11 @@ function App() {
   useEffect(() => {
     document.title = `Portfolio - ${highlights[highlightIndex]}`;
   }, [highlightIndex, highlights]);
+
+  useEffect(() => {
+    const timeoutId = setTimeout(() => setIsReady(true), 150);
+    return () => clearTimeout(timeoutId);
+  }, []);
 
   return (
     <div className="page">
@@ -46,7 +52,10 @@ function App() {
       </header>
 
       <main>
-        <section className="hero" id="home">
+        <section
+          className={`hero reveal ${isReady ? "is-visible" : ""}`}
+          id="home"
+        >
           <div className="hero-copy">
             <h1>Desenvolvedor front-end criativo</h1>
             <p>
@@ -59,7 +68,10 @@ function App() {
           </div>
         </section>
 
-        <section className="projects" id="projects">
+        <section
+          className={`projects reveal ${isReady ? "is-visible" : ""}`}
+          id="projects"
+        >
           <h2>Projetos</h2>
           <div className="projects-grid">
             {[
@@ -92,7 +104,10 @@ function App() {
                 image: "/project-landing.svg",
               },
             ].map((project) => (
-              <article key={project.title} className="project-card">
+              <article
+                key={project.title}
+                className={`project-card reveal ${isReady ? "is-visible" : ""}`}
+              >
                 <div className="project-image">
                   <img src={project.image} alt={project.title} />
                 </div>
@@ -111,7 +126,10 @@ function App() {
           </div>
         </section>
 
-        <section className="about" id="about">
+        <section
+          className={`about reveal ${isReady ? "is-visible" : ""}`}
+          id="about"
+        >
           <h2>Sobre mim</h2>
           <div className="timeline">
             <img
@@ -119,20 +137,37 @@ function App() {
               src="/linhadotempo.svg"
               alt="Linha do tempo"
             />
-            {["2018", "2019", "2020", "2021"].map((year) => (
-              <article key={year}>
-                <h3>{year}</h3>
-                <p>
-                  Experiencia em projetos web com foco em design, codigo limpo e
-                  entrega de valor ao cliente.
-                </p>
+            {[
+              {
+                year: "2025",
+                text: "Suporte Tecnico - R3 Sistemas (Harpia WMS).",
+              },
+              {
+                year: "2023",
+                text: "Encarregado de Expedicao - Epoca Distribuicao.",
+              },
+              {
+                year: "2022",
+                text: "Assistente de Logistica II / Faturista - Epoca Distribuicao.",
+              },
+              {
+                year: "2020",
+                text: "Auxiliar de Faturamento - Epoca Distribuicao.",
+              },
+            ].map((item) => (
+              <article
+                key={item.year}
+                className={`reveal ${isReady ? "is-visible" : ""}`}
+              >
+                <h3>{item.year}</h3>
+                <p>{item.text}</p>
               </article>
             ))}
           </div>
         </section>
       </main>
 
-      <footer className="footer">
+      <footer className={`footer reveal ${isReady ? "is-visible" : ""}`}>
         <div className="footer-contact">
           <span>Meu contato: (31) 991862389</span>
           <span>Email: brunomateusoliveira6@gmail.com.br</span>

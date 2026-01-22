@@ -12,6 +12,10 @@
 - [x] Conteúdo personalizado (sem Lorem Ipsum)
 - [x] Uso de hooks do React (`useState` e `useEffect`)
 
+## Link do Figma
+
+- https://www.figma.com/design/O2j7uVVhXUnV6dadZc2MMw/Desafio-03--Desenvolva-um-portf%C3%B3lio-com-React-hooks?node-id=0-1&p=f&t=CjDizAV8EAejpx8t-0
+
 ## Sobre o projeto
 
 Portfólio profissional desenvolvido com React e Vite, seguindo o Template 02 do Figma. O objetivo é apresentar projetos, experiências e informações de contato de forma clara e moderna.
